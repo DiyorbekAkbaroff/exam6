@@ -1,8 +1,8 @@
 # TypeScript + Express + PostgreSQL + Sequelize Backend
 
-Bu loyiha TypeScript, Express.js, PostgreSQL va Sequelize ORM yordamida yaratilgan backend API hisoblanadi. Loyiha foydalanuvchilar, o'qituvchilar, talabalar va guruhlarni boshqarish uchun mo'ljallangan.
+Bu loyiha TypeScript, Express.js, PostgreSQL va Sequelize ORM yordamida yaratilgan backend API. Eslatib otaman siz ozizni .env faylizni to'g'irlab quying. Gitignorega tiqmadim
 
-## Xususiyatlar
+## Funksiyalari
 
 - **Users CRUD**: Foydalanuvchilarni yaratish, o'qish, yangilash va o'chirish
 - **Groups CRUD**: Guruhlarni boshqarish
@@ -70,3 +70,7 @@ curl -X POST http://localhost:3000/api/group-students/add \
     "group_id": 1
   }'
 ```
+
+# Linux uchun ishlaydigan joylardan foydalanganman! Windows yoki Macda ishlamasligi mumkin API misollari
+
+### Qo'shimcha savollar uchun telegramim: @dior_uzb
